@@ -105,16 +105,6 @@ result = github_search("Python machine learning")
 - 代码结构清晰，易于扩展
 - 直接返回Python数据结构，便于集成和处理
 - README内容不截断，提供完整信息
-
-## 测试
-
-运行测试脚本验证功能：
-```bash
-# 测试JSON输出格式
-python test_json_output.py
-
-# 测试MCP返回格式
-python test_mcp_return.py
 ```
 
 ## 许可证
