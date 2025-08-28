@@ -127,5 +127,9 @@ def github_search(query: str) -> List[Dict[str, Any]]:
     except Exception as e:
         return []
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server"""
     mcp.run(transport='stdio')
+
+if __name__ == "__main__":
+    main()
